@@ -1,0 +1,117 @@
+# Installation
+
+Currently, MetalDiffusion can only be installed by building from source.
+
+## Build from source
+
+These installation instructions are geared towards use on an Intel Mac.
+
+This program is best utilized within a python virtual environment, making it independent of the python already installed on MacOS.
+### Programs required
+
+1) Terminal
+2) Homebrew
+3) Pyenv
+4) Python 3.9
+5) Git
+
+`Terminal` will be used for all of the following commands:
+
+### Install Homebrew, if not already installed
+
+`Homebrew` is a fundamental tool for Mac and is required for this installation process.
+
+```bash
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
+
+### Install/Update pyenv
+
+`pyenv` allows you to install Python independently from the Mac's base installation.
+
+```bash
+brew install pyenv
+```
+
+If pyenv is already installed, then Homebrew will update pyenv
+
+### Install Python via pyenv
+
+```bash
+pyenv install 3.9.0
+```
+
+### Set the global Python
+
+Set the global python that the Mac will use to the newly installed, via pyenv, python.
+
+```bash
+pyenv global 3.9.0
+```
+
+This step will override which version and the location of python the Mac will use, allowing for easier updating and control.
+
+### Install/Update git
+
+`git` allows you to download this repository (repo)
+
+```bash
+brew install git
+```
+
+If git is already installed, then Homebrew will update git
+
+### Download the github repo
+
+Navigate to a folder/directory you want to create your virtual environment in. For example: `/Users/MacUser`
+
+Download the repo, either by downloading the
+[zip](https://github.com/soten355/stable-diffusion-tensorflow-IntelMetal/archive/refs/heads/master.zip)
+file or by cloning the repo with git:
+
+```bash
+git clone https://github.com/soten355/MetalDiffusion.git
+```
+
+### Start working in the virutal environment
+
+First, navigate to the root folder in the github repo that was just installed. For example:
+
+```bash
+cd /Users/MacUser/MetalDiffusion/
+```
+
+#### Create a virtual environment with *virtualenv*
+
+1) Create your virtual environment for `python`:
+
+    ```bash
+    python -m venv venv
+    ```
+   
+2) Activate your virtual environment:
+
+    ```bash
+    source venv/bin/activate
+    ```
+3) Install dependencies using the `requirements.txt` file:
+
+    ```bash
+    pip install pip --upgrade --no-cache-dir
+    ```
+
+4) Install dependencies using the `requirements.txt` file:
+
+    ```bash
+    pip install -r requirements.txt --no-cache-dir
+    ```
+5) Run the program:
+    
+    ```bash
+    python dream.py
+    ```
+6) When finished using Stable Diffusion, deactivate the virtual environment:
+    
+    ```bash
+    deactivate
+    ```
