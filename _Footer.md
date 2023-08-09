@@ -1,1 +1,0 @@
-Developed by [http://www.AJYoungDP.com](AJ Young)
