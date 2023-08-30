@@ -7,6 +7,11 @@ Currently, MetalDiffusion can only be installed by building from source.
 These installation instructions are geared towards use on an Intel Mac.
 
 This program is best utilized within a python virtual environment, making it independent of the python already installed on MacOS.
+
+### Required MacOS Version:
+
+**Ventura or newer**
+
 ### Programs required
 
 1) Terminal
