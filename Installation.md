@@ -99,7 +99,7 @@ cd /Users/MacUser/MetalDiffusion/
     ```bash
     source venv/bin/activate
     ```
-3) Install dependencies using the `requirements.txt` file:
+3) Upgrade PIP (python package manager):
 
     ```bash
     pip install pip --upgrade --no-cache-dir
