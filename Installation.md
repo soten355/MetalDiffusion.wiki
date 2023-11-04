@@ -17,7 +17,7 @@ This program is best utilized within a python virtual environment, making it ind
 1) Terminal
 2) Homebrew
 3) Pyenv
-4) Python 3.9
+4) Python 3.9 (3.11 recommended)
 5) Git
 
 `Terminal` will be used for all of the following commands:
