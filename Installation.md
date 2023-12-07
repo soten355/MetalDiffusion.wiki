@@ -120,3 +120,16 @@ cd /Users/MacUser/MetalDiffusion/
     ```bash
     deactivate
     ```
+
+# Troubleshooting
+
+## zsh: command not found: python
+
+The most likely reason is that pyenv was not installed properly. After installing pyenv, but before installing python, run this code in terminal:
+
+```bash
+echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.zshrc
+echo 'export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.zshrc
+echo 'eval "$(pyenv init -)"' >> ~/.zshrc
+source ~/.zshrc
+```
