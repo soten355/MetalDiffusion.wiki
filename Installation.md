@@ -65,6 +65,14 @@ pyenv global 3.9.0
 
 This step will override which version and the location of python the Mac will use, allowing for easier updating and control.
 
+### Verify Python Installation
+
+Check if python was installed correctly:
+
+```bash
+python --version
+```
+
 ### Install/Update git
 
 `git` allows you to download this repository (repo)
@@ -132,17 +140,6 @@ cd /Users/MacUser/MetalDiffusion/
 
 # Troubleshooting
 
-## zsh: command not found: python
-
-The most likely reason is that pyenv was not installed properly. After installing pyenv, but before installing python, run this code in terminal:
-
-```bash
-echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.zshrc
-echo 'export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.zshrc
-echo 'eval "$(pyenv init -)"' >> ~/.zshrc
-source ~/.zshrc
-```
-
 ## zsh: command not found: brew
 
 Most likely, bash commands necessary for `homebrew` were not executed in `Terminal`. Re-install `homebrew` and look for the specific bash commands it requires to be entered into `Terminal`. Those commands will be listed at the end of `homebrew`'s installation.
@@ -151,6 +148,17 @@ Here's an example of what that command could look like for an M1 Mac:
 
 ```bash
 echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.zshrc
+source ~/.zshrc
+```
+
+## zsh: command not found: python
+
+The most likely reason is that pyenv was not installed properly. After installing pyenv, but before installing python, run this code in terminal:
+
+```bash
+echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.zshrc
+echo 'export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.zshrc
+echo 'eval "$(pyenv init -)"' >> ~/.zshrc
 source ~/.zshrc
 ```
 
