@@ -30,6 +30,14 @@ This program is best utilized within a python virtual environment, making it ind
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
+Check if brew installed correctly:
+
+```bash
+brew -v
+```
+
+If a message like `Homebrew 3.5.2` is displayed, then it's been successfully installed.
+
 ### Install/Update pyenv
 
 `pyenv` allows you to install Python independently from the Mac's base installation.
@@ -78,7 +86,7 @@ file or by cloning the repo with git:
 git clone https://github.com/soten355/MetalDiffusion.git
 ```
 
-### Start working in the virutal environment
+### Start working in the virtual environment
 
 First, navigate to the root folder in the github repo that was just installed. For example:
 
@@ -133,3 +141,24 @@ echo 'export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.zshrc
 echo 'eval "$(pyenv init -)"' >> ~/.zshrc
 source ~/.zshrc
 ```
+
+## zsh: command not found: brew
+
+Most likely, bash commands necessary for `homebrew` were not executed in `Terminal`. Re-install `homebrew` and look for the specific bash commands it requires to be entered into `Terminal`. Those commands will be listed at the end of `homebrew`'s installation.
+
+Here's an example of what that command could look like for an M1 Mac:
+
+```bash
+echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.zshrc
+source ~/.zshrc
+```
+
+## ModuleNotFoundError: No module name '_lzma'
+
+This error is caused by an incorrect installation of `Python` through `pyenv`. Uninstall any python versions from pyenv and run the following code through `Homebrew`:
+
+```bash
+brew install openssl readline sqlite3 xz zlib tcl-tk
+```
+
+Now re-install `Python` through `pyenv`
