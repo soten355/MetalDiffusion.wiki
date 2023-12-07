@@ -31,7 +31,7 @@ This program is best utilized within a python virtual environment, making it ind
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
-Check if brew installed correctly:
+#### Check if brew installed correctly:
 
 ```bash
 brew -v
@@ -55,7 +55,7 @@ If pyenv is already installed, then Homebrew will update pyenv
 pyenv install 3.9.0
 ```
 
-### Set the global Python
+#### Set the global Python
 
 Set the global python that the Mac will use to the newly installed, via pyenv, python.
 
@@ -65,13 +65,15 @@ pyenv global 3.9.0
 
 This step will override which version and the location of python the Mac will use, allowing for easier updating and control.
 
-### Verify Python Installation
+#### Verify Python Installation
 
 Check if python was installed correctly:
 
 ```bash
 python --version
 ```
+
+If installed correctly, `Terminal` will display something like `Python 3.11.0`
 
 ### Install/Update git
 
@@ -83,7 +85,7 @@ brew install git
 
 If git is already installed, then Homebrew will update git
 
-### Download the github repo
+### Download the **MetalDiffusion** github repo
 
 Navigate to a folder/directory you want to create your virtual environment in. For example: `/Users/MacUser`
 
