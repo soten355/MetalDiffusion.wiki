@@ -15,10 +15,11 @@ This program is best utilized within a python virtual environment, making it ind
 ### Programs required
 
 1) Terminal
-2) Homebrew
-3) Pyenv
-4) Python 3.9 (3.11 recommended)
-5) Git
+2) Xcode (obtained from the Apple App Store)
+3) Homebrew
+4) Pyenv
+5) Python, minimum version 3.9 **(3.11 recommended)**
+6) Git
 
 `Terminal` will be used for all of the following commands:
 
