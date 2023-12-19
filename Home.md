@@ -14,6 +14,6 @@ More about Divum Gupta: https://github.com/divamgupta/stable-diffusion-tensorflo
 
 ## Ethics
 
-MetalDiffusion respects the copyright autonomy of artists. This means MetalDiffusion will not download any weights for diffusion models, like Stable Diffusion. It is up to the user to determine which weights they can use with MetalDiffusion that do not violate copyright.
+MetalDiffusion respects the copyright autonomy of artists. This means MetalDiffusion will not automatically download any weights for diffusion models, like Stable Diffusion. It is up to the user to determine which weights they can use with MetalDiffusion that do not violate copyright.
 
 MetalDiffusion will always be a **Free and Open Source Software**, in keeping with the spirit of GIMP, Blender, and so many other FOSS that artists can use.
